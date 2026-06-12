@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AyG Multitienda</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ff00aa, #ffd400);
+        color: #fff;
+    }
+
+    header {
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        background: rgba(0,0,0,0.2);
+    }
+
+    .container {
+        display: flex;
+    }
+
+    .menu {
+        width: 220px;
+        background: rgba(0,0,0,0.3);
+        padding: 15px;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+    }
+
+    .menu button {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        cursor: pointer;
+        background: #fff;
+        color: #000;
+        font-weight: bold;
+        border-radius: 8px;
+    }
+
+    .content {
+        flex: 1;
+        padding: 20px;
+    }
+
+    .section {
+        margin-bottom: 50px;
+        padding: 20px;
+        background: rgba(0,0,0,0.25);
+        border-radius: 12px;
+    }
+
+    .right-quotes {
+        width: 200px;
+        background: rgba(0,0,0,0.25);
+        padding: 15px;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+    }
+
+    .quote {
+        margin: 15px 0;
+        font-style: italic;
+    }
+
+    .hamburger {
+        display: none;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    footer {
+        text-align: center;
+        padding: 30px;
+    }
+
+    a {
+        color: #fff;
+        font-weight: bold;
+    }
+
+    /* Hearts animation */
+    .heart {
+        position: fixed;
+        font-size: 20px;
+        color: rgba(255,255,255,0.8);
+        animation: floatUp 6s linear infinite;
+    }
+
+    @keyframes floatUp {
+        0% { transform: translateY(0); opacity: 1; }
+        100% { transform: translateY(-100vh); opacity: 0; }
+    }
+
+    @media(max-width: 768px){
+        .container {
+            flex-direction: column;
+        }
+        .menu, .right-quotes {
+            width: 100%;
+            height: auto;
+            position: relative;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>AyG Multitienda</header>
+
+<div class="container">
+
+    <div class="menu">
+        <button onclick="window.location.href='https://wa.me/5493704926421'">Productos de tienda</button>
+        <button onclick="window.location.href='https://wa.me/5493704926421'">Alta costura</button>
+        <button onclick="window.location.href='https://wa.me/5493704050981'">Maquillaje y peinados</button>
+        <button onclick="window.open('https://m.facebook.com/story.php?story_fbid=1803105707763568&substory_index=2599424093895414&id=100041924690582&mibextid=Nif5oz')">Quiénes somos</button>
+    </div>
+
+    <div class="content">
+        <div class="section">
+            <h2>Productos de tienda</h2>
+            <p>Termos, vasos térmicos, cubiertos, mates y más.</p>
+        </div>
+
+        <div class="section">
+            <h2>Alta costura</h2>
+            <p>Vestidos de fiesta, arreglos, disfraces personalizados.</p>
+        </div>
+
+        <div class="section">
+            <h2>Maquillaje y peinados</h2>
+            <p>Maquillaje social, artístico, peinados con trenzas, uñas y pestañas pelo a pelo.</p>
+        </div>
+
+        <footer>
+            <p>Síguenos en Instagram</p>
+            <a href="https://www.instagram.com/almaygenesisfair?igsh=MWplazA2ZnRtczJvZA==">Instagram AyG Multitienda</a>
+        </footer>
+    </div>
+
+    <div class="right-quotes">
+        <div class="quote">✨ Cree en ti y todo será posible</div>
+        <div class="quote">💖 La belleza comienza en el momento en que decides ser tú misma</div>
+        <div class="quote">🌸 Cada día es una nueva oportunidad</div>
+    </div>
+
+</div>
+
+<script>
+function createHearts() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.top = "100vh";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHearts, 300);
+</script>
+
+</body>
+</html>
